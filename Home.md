@@ -5,6 +5,9 @@ IMPLEMENTASI ITIL PADA APLIKASI GO UM
 * Service Portofolio Management
 Dalam aplikasi GO UM yang mengusung usaha _mikro_ tentunya perlu investasi yang lebih lagi dari para investor guna untuk menunjang layanan tepat untuk memenuhi hasil bisnis yang di harapkan tentunya. 
 * Financial Management
+Kebutuhan penyedia layanan pada aplikasi GO UM perlu di tingkatkan agar bisa menjadi usaha _micro_ yang lebih di kenal banyak kalangan. Meningkatkan kompleksitas aplikasi melali jaringan.
+* Demand Management
+Merancang strategy mengelola permintaan konsumen sangatlah krusial karena ini berkaitan dengan baik dan buruknya kondisi _supply chain_ di dalam suatu bisnis berbasis aplikasi. Di dalam aplikasi GO UM saya rasa sudah hampir memenuhi kebutuhan kalangan masyarakat pada umumnya, namun perlu di tingkatkan dari segi peneyedia barang, seperti barang-barang elektronik (hp, tv, dll) 
  
 **2. SERVICE DESIGN**
 
