@@ -11,7 +11,13 @@ Merancang strategy mengelola permintaan konsumen sangatlah krusial karena ini be
  
 **2. SERVICE DESIGN**
 * Service Catalogue Management/SCM
-Dalam aplikasi GO UM ini terbilang cukup **Protect**. Karena ketika saya download aplikasi ini ada deskripsi > Tidak di desain untuk anak-anak> 
+Dalam aplikasi GO UM ini terbilang cukup **Protect**. Karena ketika saya download aplikasi ini ada deskripsi " Tidak di desain untuk anak-anak".  Dari segi tampilan katalognya cukup menarik dan tidak membuat orang yang menggunakan bingung.
+* Service Level Management/SLM 
+Saya tidak mengetahui persis _start up_ seperti apa yang pertama kali di terapkan aplikasi GO UM. Apakah hanya katalognya yang dulu sama seperti yang sekarang atau sudah berganti. Layanan operasional dan Performa layanan sudah terukur dan baik.
+* Capacity Management 
+Kapasitas GO UM mampu menyesuaikan permintaan bisnis yang ada. Perlu adanya lagi inovasi-inovasi dari TI untuk menambah target bisnis.
+* Availability Management  
+
 
 **3. SERVICE TRANSISION**
 
