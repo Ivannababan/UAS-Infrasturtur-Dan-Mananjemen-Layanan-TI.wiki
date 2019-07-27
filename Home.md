@@ -1,4 +1,4 @@
-IMPLEMENTASI ITIL PADA APLIKASI GO UM
+**IMPLEMENTASI ITIL PADA APLIKASI GO UM**
 
 **1. SERVICE STRATEGY**
 
@@ -44,6 +44,6 @@ GO UM perlu manambah _help_/pusat bantuan dan atau adanya kolom komnetar untuk m
 * Access Management Process  
 GO UM menerapkan hak untuk pengguna untuk mencari-cari barang yang ada di dalam apliksai GO UM. Satu pengguna satu akun guna untuk mencegah akses oleh pengguna lain selain pemilik akun.
 * Problem Management Process
-
+Penyedia layanan TI yang harus membuat suatu sistem untuk mencegah terjadinya insiden kembali. pelanggan yang menggunakan layanan GO UM agar tidak bisa melakukaan
 
 **5. CONTINUAL SERVICE IMPROVEMENT**
