@@ -41,5 +41,9 @@ Selama penyedia layanan TI dan kebutuhan bisnis masih berlangsung, diharapkan ag
 Di perlukan adanya pemantauan yang lebih lagi dalam suatu layanan byang berbasis aplikasi dan mengevaluasinya secara terkontrol, sehingga tidak dapat menimbulkan layanan error. Dengan begitu pihak-pihak terkait yang mangatasi kesalahan mampu menangani dengan cepat dan layanan kembali dengan normal.
 * Request Fulfillment Process 
 GO UM perlu manambah _help_/pusat bantuan dan atau adanya kolom komnetar untuk memberikan informasi kepada pelanggan tentang pelanggan dan layanan umum di aplikasi GO UM. 
+* Access Management Process  
+GO UM menerapkan hak untuk pengguna untuk mencari-cari barang yang ada di dalam apliksai GO UM. Satu pengguna satu akun guna untuk mencegah akses oleh pengguna lain selain pemilik akun.
+* Problem Management Process
+
 
 **5. CONTINUAL SERVICE IMPROVEMENT**
