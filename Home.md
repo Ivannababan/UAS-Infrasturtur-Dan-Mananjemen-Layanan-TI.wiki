@@ -36,6 +36,10 @@ Pengetahuan dasar dalam menentukan dan mengimplementasikan serta menerapkan suat
 **4. SERVICE OPERATION**
 
 * Event Management Process 
-Selama penyedia layanan TI dan kebutuhan bisnis masih berlangsung, diharapkan agar penyedia layanan mendeteksi suatu hal-hal kecil yang mengakibatkan kendala untuk kelangsungan proses bisnis.
+Selama penyedia layanan TI dan kebutuhan bisnis masih berlangsung, diharapkan agar penyedia layanan mendeteksi suatu hal-hal kecil yang mengakibatkan kendala untuk kelangsungan proses bisnis. 
+* Incident Management Process 
+Di perlukan adanya pemantauan yang lebih lagi dalam suatu layanan byang berbasis aplikasi dan mengevaluasinya secara terkontrol, sehingga tidak dapat menimbulkan layanan error. Dengan begitu pihak-pihak terkait yang mangatasi kesalahan mampu menangani dengan cepat dan layanan kembali dengan normal.
+* Request Fulfillment Process 
+GO UM perlu manambah _help_/pusat bantuan dan atau adanya kolom komnetar untuk memberikan informasi kepada pelanggan tentang pelanggan dan layanan umum di aplikasi GO UM. 
 
 **5. CONTINUAL SERVICE IMPROVEMENT**
