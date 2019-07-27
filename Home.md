@@ -17,7 +17,11 @@ Saya tidak mengetahui persis _start up_ seperti apa yang pertama kali di terapka
 * Capacity Management 
 Kapasitas GO UM mampu menyesuaikan permintaan bisnis yang ada. Perlu adanya lagi inovasi-inovasi dari TI untuk menambah target bisnis.
 * Availability Management  
-
+GO UM memastikan bahwa target yang di tuju adalah kalangan masyarakat yang dominan adalah kaum Milenial. 
+* IT Service Continuity Management/ITSCM 
+Kebutuhan yang ada memaksa layanan TI untuk memperbaharui aplikasi GO UM pada waktu tertentu, agar persyaratan dan jadwal dari bisnis mampu terpenuhi.
+* Supplier Management 
+Penyedia dan layanan yang di berikan aplikasi GO UM mendukung target layanan TI dan ekspetasi bisnis.
 
 **3. SERVICE TRANSISION**
 
