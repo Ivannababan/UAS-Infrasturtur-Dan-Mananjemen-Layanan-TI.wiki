@@ -7,6 +7,9 @@ Dalam aplikasi GO UM yang mengusung usaha _mikro_ tentunya perlu investasi yang 
 * Financial Management
  
 **2. SERVICE DESIGN**
+
 **3. SERVICE TRANSISION**
+
 **4. SERVICE OPERATION**
+
 **5. CONTINUAL SERVICE IMPROVEMENT**
